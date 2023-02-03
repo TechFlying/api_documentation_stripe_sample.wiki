@@ -22,3 +22,27 @@ The API documentation sample is part of my API docs portfolio.
 - Use the GET request.
 - Use this endpoint:
 `{{baseUrl}}/v1/balance`
+- Responses will return status codes:
+-- 200 for success with the following response
+--- {
+    "object": "balance",
+    "available": [
+        {
+            "amount": 0,
+            "currency": "czk",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ],
+    "livemode": false,
+    "pending": [
+        {
+            "amount": 0,
+            "currency": "czk",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ]
+}
