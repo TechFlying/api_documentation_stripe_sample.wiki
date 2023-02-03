@@ -16,3 +16,9 @@ The API documentation sample is part of my API docs portfolio.
 
 ## Functionalities
 - Describe what the developers can use the API for (work with customers, deal with disputes, create files, check balances, etc.). Give examples that are listed on the Stripe website.
+
+### Balance
+- Use the Balance request to obtain information about the remaining money on a specific bank card.
+- Use the GET request.
+- Use this endpoint:
+`{{baseUrl}}/v1/balance`
