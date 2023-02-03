@@ -22,6 +22,8 @@ The API documentation sample is part of my API docs portfolio.
 - Use the GET request.
 - Use this endpoint:
 `{{baseUrl}}/v1/balance`
+
+#### Responses
 - Responses will return status codes:
 200 for success with the following response
 `{`
@@ -46,3 +48,6 @@ The API documentation sample is part of my API docs portfolio.
         `}`
     `]`
 `}`
+
+#### Parameters
+- Explain when to use the parameters, what they are (strings, integers, JSON). State whether they are optional or mandatory and whether there are any prefixed values. Add examples.
